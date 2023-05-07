@@ -1,6 +1,7 @@
 Welcome to the ECE484_Spectrum_Analyzer_Camera wiki!
 
 ## Introduction to Project
+For our group project, we decided to create a Spectrum Analyzer Camera. After brainstorming the idea of an entertainment system, credit to group member Rob Lytton, we thought creating a LED matrix that responds to displaying (through a split screen) both the input of sampled .wav data and the detection of a photoresistor camera would be an interesting challenge. Please navigate further below to learn more information on the Spectrum Analyzer Camera.
 
 ## Proposal
 Members - Rob Lytton, Alyssa Winn, John Dahlquist, and Teddy Lea
@@ -73,11 +74,11 @@ Initial:
 
 While working through this project, we created an itemized list of all the parts used. We also kept a log of all the hours spent working on the project by each individual member of the group, to give a more realistic outlook on how long the project should take.
 
-**Itemized List of Parts Required for the Spectrum Analyzer Camera**
+**Itemized List of Parts Required for the Spectrum Analyzer Camera:**
 <p align="center">
-  <img width="500" height="300" src="https://user-images.githubusercontent.com/89352294/236703056-6ff65850-072c-4ee8-b340-c2a906c5603a.png">
+  <img width="600" height="300" src="https://user-images.githubusercontent.com/89352294/236703056-6ff65850-072c-4ee8-b340-c2a906c5603a.png">
 </p>
 
-**Log of Teammate Work Hours**
+**Log of Teammate Work Hours:**
 
 ## Report
