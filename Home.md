@@ -3,16 +3,15 @@ Welcome to the ECE484_Spectrum_Analyzer_Camera wiki!
 ## Introduction to Project
 For our group project, we decided to create a Spectrum Analyzer Camera. After brainstorming the idea of an entertainment system, credit to group member Rob Lytton, we thought creating a LED matrix that responds to displaying (through a split screen) both the input of sampled .wav data and the detection of a photoresistor camera would be an interesting challenge. Please navigate further below to learn more information on the Spectrum Analyzer Camera.
 
-**Here is a link to our demo video:**
+**Here Are Links to Our Demo Videos**
+
+**Photoresistor Camera Demo:** https://youtube.com/shorts/GQnKj7OS_XA?feature=share
 
 ## Proposal
 Members - Rob Lytton, Alyssa Winn, John Dahlquist, and Teddy Lea
 
 Our plan is to make a spectrum analyzer. 
 This will preform the fourier transform and display the results to an array of LEDs.  We are planning for these LEDs to be multicolored from one end of the spectrum to the other to represent the different frequencies.
-
-Something similar to this project:
-https://projecthub.arduino.cc/shajeeb/924af5cb-be01-44d6-888d-200c54188e9b
 
 <p align="center">
   <img width="600" height="400" src= https://user-images.githubusercontent.com/95442814/225405335-9c833da3-c541-4728-874f-bafeebf9d219.png>
@@ -30,16 +29,6 @@ Inital Schematic:
 
 
 We will use a python script to communicate over ethernet with the Arduino to send packets of the transform.
-
-Parts:
-
-Ethernet Module (W5500): https://www.amazon.com/gp/product/B07MYY7QW2/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=misperry-20&creative=9325&linkCode=as2&creativeASIN=B07MYY7QW2&linkId=79ebbc9ffcb89f3e8ffc369f0427b16d
-
-Led Strips (WS2812B): https://www.amazon.com/dp/B01MG49QKD?psc=1&ref=ppx_yo2ov_dt_b_product_details
-
-OR LED Matrix (Adafruit): (Square, 607):
-                           https://www.adafruit.com/product/607?gclid=Cj0KCQjw2cWgBhDYARIsALggUhohS2UZLo8eeu252DALdVTg090HjBv7XJ6a4XWzCzEilPn6AEBO9f4aAurgEALw_wcB
-                           (Rectangle, 420): https://www.adafruit.com/product/420
 
 -----------------------------------------
 
@@ -67,14 +56,23 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 ## High Level Description
 
+<p align="center">
+  <img width="600" height="700" src="https://user-images.githubusercontent.com/89352294/236730981-ac16b386-7144-412c-a42d-b7fe98f4766d.jpg">
+</p>
+
 ## Issues Discovered During Project
 
 While working through the project, we ran into a few problems. Below is a bullet point list of issues we came across.
 
-          *LED Matrix displaying data incorrectly (and sometimes updating too slow).
-          *Photoresistors not reading correctly with shift register.
-          *Arduino 5V pin had a wire piece lodged into it, so we were unable to use that port.
-          *Team members not showing up to agreed upon times.
+          * Not enough Analog ports for all 32 photoresistors.
+                  - Fix: Purchased a couple shift registers to turn 4 into 16 usable ports.
+          * LED Matrix displaying data incorrectly (and sometimes updating too slow).
+                  - Fix: Read through the Adafruit library to understand premade commands better.
+          * Photoresistors not reading correctly with shift register.
+                  - Fix: Creating two separate variables for each row of the breadboard.
+          * Arduino 5V pin had a wire piece lodged into it, so we were unable to use that port.
+                  - Fix: Implemented the use of an Arduino Mega, also giving us extra ports to use.
+          * Team members not showing up to agreed upon times.
 
 ## Cost/Time Spent on Project
 
@@ -82,11 +80,21 @@ While working through this project, we created an itemized list of all the parts
 
 **Itemized List of Parts Required for the Spectrum Analyzer Camera:**
 <p align="center">
-  <img width="600" height="300" src="https://user-images.githubusercontent.com/89352294/236703056-6ff65850-072c-4ee8-b340-c2a906c5603a.png">
+  <img width="600" height="300" src="https://user-images.githubusercontent.com/89352294/236732509-19f5290e-5e36-4e47-98d8-718baaedd47c.png">
 </p>
 
 **Log of Teammate Work Hours:**
 
 ## Conclusion
 
+Below is a picture of our final circuit design for both the camera and the spectrum analyzer.
+
+<p align="center">
+  <img width="600" height="600" src="https://user-images.githubusercontent.com/89352294/236730609-75a2ceb3-1c65-43fa-9678-b7ec356aaea4.jpg">
+</p>
+
 ## References
+
+* https://petapixel.com/2019/05/20/i-built-a-kilopixel-camera-that-uses-a-single-photoresistor-for-portraits/
+
+* https://projecthub.arduino.cc/shajeeb/924af5cb-be01-44d6-888d-200c54188e9b
