@@ -96,6 +96,10 @@ While working through this project, we created an itemized list of all the parts
 
 **Log of Teammate Work Hours:**
 
+<p align="center">
+  <img width="400" height="200" src="https://user-images.githubusercontent.com/89352294/236976146-7fe9467e-f1af-41be-a619-c25558fcf7c6.png">
+</p>
+
 ## Conclusion
 
 Below is a picture of our final circuit design for both the camera and the spectrum analyzer.
