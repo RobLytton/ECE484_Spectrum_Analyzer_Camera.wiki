@@ -109,12 +109,20 @@ Shift Register Close-Up
   <img width="600"  src="https://user-images.githubusercontent.com/89352294/236730981-ac16b386-7144-412c-a42d-b7fe98f4766d.jpg">
 </p>
 
+LED Matrix (32x64)
+<p align="center">
+  <img width="600"  src="https://user-images.githubusercontent.com/95442814/236988826-77cbb353-ec95-483d-ba9b-db8db64c7c8e.jpg">
+</p>
+
 Arduino Mega Board
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/95442814/236980919-cb0d5de3-b998-46cd-a835-0d0bb33cd9ac.jpg">
 </p>
 
-
+Power Supply (5V)
+<p align="center">
+  <img width="600"  src="https://user-images.githubusercontent.com/95442814/236988876-df6b058e-7683-4903-a088-a558e9c78b79.jpg">
+</p>
 
 
 
