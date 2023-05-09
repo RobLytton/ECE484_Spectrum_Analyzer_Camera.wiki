@@ -132,7 +132,7 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 
 
-# Issues Discovered During Project
+# Issues Encountered
 
 While working through the project, we ran into a few problems. Below is a bullet point list of issues we came across.
 
@@ -146,7 +146,7 @@ While working through the project, we ran into a few problems. Below is a bullet
                   - Fix: Implemented the use of an Arduino Mega, also giving us extra ports to use.
           * Team members not showing up to agreed upon times.
 
-# Cost/Time Spent on Project
+# Time Breakdown
 
 While working through this project, we created an itemized list of all the parts used. We also kept a log of all the hours spent working on the project by each individual member of the group, to give a more realistic outlook on how long the project should take.
 
