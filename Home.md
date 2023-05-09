@@ -124,6 +124,10 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
   <img width="600"  src="https://user-images.githubusercontent.com/95442814/236988876-df6b058e-7683-4903-a088-a558e9c78b79.jpg">
 </p>
 
+**Full Setup**
+<p align="center">
+  <img width="600" src="https://user-images.githubusercontent.com/89352294/236730609-75a2ceb3-1c65-43fa-9678-b7ec356aaea4.jpg">
+</p>
 
 
 
@@ -170,14 +174,6 @@ While working through this project, we created an itemized list of all the parts
 
 <p align="center">
   <img width="400" height="200" src="https://user-images.githubusercontent.com/89352294/236976146-7fe9467e-f1af-41be-a619-c25558fcf7c6.png">
-</p>
-
-# Conclusion
-
-Below is a picture of our final circuit design for both the camera and the spectrum analyzer.
-
-<p align="center">
-  <img width="600" height="600" src="https://user-images.githubusercontent.com/89352294/236730609-75a2ceb3-1c65-43fa-9678-b7ec356aaea4.jpg">
 </p>
 
 # References
