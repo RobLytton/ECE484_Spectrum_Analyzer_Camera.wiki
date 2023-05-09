@@ -71,6 +71,11 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
   <img width="600" height="700" src="https://user-images.githubusercontent.com/89352294/236730981-ac16b386-7144-412c-a42d-b7fe98f4766d.jpg">
 </p>
 
+<p align="center">
+  <img width="600" height="700" src="https://user-images.githubusercontent.com/95442814/236979239-b3bca930-45d9-4155-ab7f-cc4aeadb22a1.jpg">
+</p>
+
+
 ## Issues Discovered During Project
 
 While working through the project, we ran into a few problems. Below is a bullet point list of issues we came across.
