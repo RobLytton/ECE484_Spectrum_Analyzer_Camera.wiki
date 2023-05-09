@@ -7,7 +7,7 @@ For our group project, we decided to create a Spectrum Analyzer Camera. After br
 **Here Are Links to Our Demo Videos**
 
 <p align="center">
-  <img width="600"  src= https://user-images.githubusercontent.com/95442814/236979639-772a0324-e942-4270-a747-4059ae18d721.jpg>
+  <img width="600"  src= https://user-images.githubusercontent.com/95442814/236980665-92f8ca60-6f73-459c-875f-695cb040414c.jpg>
 </p>
 
 <p align="center">
@@ -83,15 +83,18 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
   <img width="600" height="700" src="https://user-images.githubusercontent.com/89352294/236730981-ac16b386-7144-412c-a42d-b7fe98f4766d.jpg">
 </p>
 
-![IMG_6162](https://user-images.githubusercontent.com/95442814/236979614-d44f4d46-22d1-4002-bb20-47604d841432.jpg)
+![IMG_6161](https://user-images.githubusercontent.com/95442814/236980846-16b8c444-4580-4d26-a3e0-31e5595bb5b6.jpg)
 
-![IMG_6161](https://user-images.githubusercontent.com/95442814/236979619-66fd00a0-8c7b-4444-bda4-fd89c9e7b8f5.jpg)
+![IMG_6160](https://user-images.githubusercontent.com/95442814/236980866-49e1a1b2-df31-4b2a-bf97-2b76d9f6142c.jpg)
 
-![IMG_6160](https://user-images.githubusercontent.com/95442814/236979623-cd1c4a8d-9e5c-4804-8523-4e293293a1ab.jpg)
+![IMG_6159](https://user-images.githubusercontent.com/95442814/236980883-de1e7aa2-48f9-448e-9530-873b29dd1592.jpg)
 
-![IMG_6159](https://user-images.githubusercontent.com/95442814/236979627-73d4f26a-a7bc-4953-8a2d-c74dd0ac31db.jpg)
+![IMG_6158](https://user-images.githubusercontent.com/95442814/236980901-43f6b72e-e6cf-4947-b424-bffadadffbe2.jpg)
 
-![IMG_6158](https://user-images.githubusercontent.com/95442814/236979632-3014b7e1-29fd-4a2e-9c41-01f6fb26c8f6.jpg)
+![IMG_6162](https://user-images.githubusercontent.com/95442814/236980919-cb0d5de3-b998-46cd-a835-0d0bb33cd9ac.jpg)
+
+
+
 
 
 
