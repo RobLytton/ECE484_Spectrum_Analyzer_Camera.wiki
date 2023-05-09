@@ -6,8 +6,13 @@ For our group project, we decided to create a Spectrum Analyzer Camera. After br
 ***
 **Here Are Links to Our Demo Videos**
 
+<p align="center">
+  <img width="600"  src= https://user-images.githubusercontent.com/95442814/236979639-772a0324-e942-4270-a747-4059ae18d721.jpg>
+</p>
 
-![IMG_6163](https://user-images.githubusercontent.com/95442814/236979401-3bd22929-eb4c-4f98-bf4f-7fef45e98031.jpg)
+<p align="center">
+  <img width="600"  src= https://user-images.githubusercontent.com/95442814/236979401-3bd22929-eb4c-4f98-bf4f-7fef45e98031.jpg>
+</p>
 
 **Photoresistor Camera Demo:** https://youtube.com/shorts/GQnKj7OS_XA?feature=share
 
@@ -88,7 +93,7 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 ![IMG_6158](https://user-images.githubusercontent.com/95442814/236979632-3014b7e1-29fd-4a2e-9c41-01f6fb26c8f6.jpg)
 
-![IMG_6157](https://user-images.githubusercontent.com/95442814/236979639-772a0324-e942-4270-a747-4059ae18d721.jpg)
+
 
 
 
