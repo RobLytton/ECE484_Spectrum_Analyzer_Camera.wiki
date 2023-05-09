@@ -6,10 +6,12 @@ For our group project, we decided to create a Spectrum Analyzer Camera. After br
 ***
 **Here Are Links to Our Demo Videos**
 
+Spectrum Analyzer
 <p align="center">
   <img width="600"  src= https://user-images.githubusercontent.com/95442814/236980665-92f8ca60-6f73-459c-875f-695cb040414c.jpg>
 </p>
 
+Spectrum Analyzer and Photoresistor Camera
 <p align="center">
   <img width="600"  src= https://user-images.githubusercontent.com/95442814/236979401-3bd22929-eb4c-4f98-bf4f-7fef45e98031.jpg>
 </p>
