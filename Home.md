@@ -129,19 +129,18 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 # Arduino/Python Coding
 
-Our Python code takes in an audio file and samples it in semi real time
-it does this by sampling every 8th of a second
-it then takes the fft of those samples and averages them into 64 samples
-it then sends the max value of that fft sample
-the next data sent over the ethernet is the 64 samples of the fft
+Our Python code takes in an audio file and samples it in semi real time. It does this by sampling every 8th of a second. Then the program takes the fast Fourier transform (fft) of those samples and averages them into 64 samples it finds this by the formulas below. Next it sends the max value of that real time fft sample so the Arduino can normalize it. It then begins to send the 64 samples of that fft to the matrix and repeats this till the end of the song
+
+Samples per fft = sampling rate / update rate
+Number of averaged samples = Samples per fft / Matrix length
 
 Our Arduino code puts each sample into the matrix and sends 2 different ready signals back to the master
--1 means it is ready for next fft 
--2 means it is ready for the next samp
+-1 means it is ready for next fft
+-2 means it is ready for the next sample
+The code overlays a color spectrum over it
 
-There is another section of our code that cycles through a 2 shift registers and gets the values from a 
-2*8 matrix of photoresistors and maps it to the bottom of our led matrix
-
+There is another section of our code that cycles through 2 analog shift registers and gets the values from a 
+2*8 matrix of photoresistors and maps each photo resistor to a 4*4 square at the bottom of our led matrix
 
 # Issues Encountered
 
@@ -153,6 +152,7 @@ While working through the project, we ran into a few problems. Below is a bullet
                   - Fix: Read through the Adafruit library to understand premade commands better.
           * Photoresistors not reading correctly with shift register.
                   - Fix: Creating two separate variables for each row of the breadboard.
+                  - Fix: Soldering male headers into the holes of the registers.
           * Arduino 5V pin had a wire piece lodged into it, so we were unable to use that port.
                   - Fix: Implemented the use of an Arduino Mega, also giving us extra ports to use.
          
