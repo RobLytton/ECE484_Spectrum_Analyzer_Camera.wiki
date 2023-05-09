@@ -1,17 +1,17 @@
 Welcome to the ECE484_Spectrum_Analyzer_Camera wiki!
 
-## Introduction to Project
+# Introduction to Project
 For our group project, we decided to create a Spectrum Analyzer Camera. After brainstorming the idea of an entertainment system, credit to group member Rob Lytton, we thought creating a LED matrix that responds to displaying (through a split screen) both the input of sampled .wav data and the detection of a photoresistor camera would be an interesting challenge. Please navigate further below to learn more information on the Spectrum Analyzer Camera.
 
-***
 **Here Are Links to Our Demo Videos**
 
-Spectrum Analyzer
+
+**Spectrum Analyzer**
 <p align="center">
   <img width="600"  src= https://user-images.githubusercontent.com/95442814/236980665-92f8ca60-6f73-459c-875f-695cb040414c.jpg>
 </p>
 
-Spectrum Analyzer and Photoresistor Camera
+**Spectrum Analyzer and Photoresistor Camera**
 <p align="center">
   <img width="600"  src= https://user-images.githubusercontent.com/95442814/236979401-3bd22929-eb4c-4f98-bf4f-7fef45e98031.jpg>
 </p>
@@ -19,7 +19,7 @@ Spectrum Analyzer and Photoresistor Camera
 **Photoresistor Camera Demo:** https://youtube.com/shorts/GQnKj7OS_XA?feature=share
 
 **Photoresistor Camera & Spectrum Analyzer Demo:** https://youtu.be/xWWPARg5Cgk
-## Proposal
+# Proposal
 Members - Rob Lytton, Alyssa Winn, John Dahlquist, and Teddy Lea
 
 Our plan is to make a spectrum analyzer. 
@@ -64,7 +64,7 @@ This kind of idea where the synthesizer is on top on a picture:
   <img width="600" height="200" src= https://user-images.githubusercontent.com/95442814/225406496-231b97b7-3ce5-47a5-bd06-ada7c2e406a0.png>
 </p>
 
-## Design Process
+# Design Process
 At the beginning of our project, a Gantt chart was created by Teddy Lea to keep track of our progress throughout the semester. 
 
 **Gantt Chart Link:**
@@ -82,44 +82,44 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 
 
-## High Level Description
+# Components
 
-Ethernet Module
+**Ethernet Module**
 <p align="center">
   <img width="600"  src="https://user-images.githubusercontent.com/95442814/236980846-16b8c444-4580-4d26-a3e0-31e5595bb5b6.jpg">
 </p>
 
-Left Photoresistor Array (2x8)
+**Left Photoresistor Array (2x8)**
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/95442814/236980883-de1e7aa2-48f9-448e-9530-873b29dd1592.jpg">
 </p>
 
-Right Photoresistor Array (2x8)
+**Right Photoresistor Array (2x8)**
 <p align="center">
   <img width="600"  src="https://user-images.githubusercontent.com/95442814/236980866-49e1a1b2-df31-4b2a-bf97-2b76d9f6142c.jpg">
 </p>
 
-Shift Registers
+**Shift Registers**
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/95442814/236980901-43f6b72e-e6cf-4947-b424-bffadadffbe2.jpg">
 </p>
 
-Shift Register Close-Up
+**Shift Register Close-Up**
 <p align="center">
   <img width="600"  src="https://user-images.githubusercontent.com/89352294/236730981-ac16b386-7144-412c-a42d-b7fe98f4766d.jpg">
 </p>
 
-LED Matrix (32x64)
+**LED Matrix (32x64)**
 <p align="center">
   <img width="600"  src="https://user-images.githubusercontent.com/95442814/236988826-77cbb353-ec95-483d-ba9b-db8db64c7c8e.jpg">
 </p>
 
-Arduino Mega Board
+**Arduino Mega Board**
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/95442814/236980919-cb0d5de3-b998-46cd-a835-0d0bb33cd9ac.jpg">
 </p>
 
-Power Supply (5V)
+**Power Supply (5V)**
 <p align="center">
   <img width="600"  src="https://user-images.githubusercontent.com/95442814/236988876-df6b058e-7683-4903-a088-a558e9c78b79.jpg">
 </p>
@@ -127,10 +127,12 @@ Power Supply (5V)
 
 
 
+# Arduino/Python Coding
 
 
 
-## Issues Discovered During Project
+
+# Issues Discovered During Project
 
 While working through the project, we ran into a few problems. Below is a bullet point list of issues we came across.
 
@@ -144,7 +146,7 @@ While working through the project, we ran into a few problems. Below is a bullet
                   - Fix: Implemented the use of an Arduino Mega, also giving us extra ports to use.
           * Team members not showing up to agreed upon times.
 
-## Cost/Time Spent on Project
+# Cost/Time Spent on Project
 
 While working through this project, we created an itemized list of all the parts used. We also kept a log of all the hours spent working on the project by each individual member of the group, to give a more realistic outlook on how long the project should take.
 
@@ -159,7 +161,7 @@ While working through this project, we created an itemized list of all the parts
   <img width="400" height="200" src="https://user-images.githubusercontent.com/89352294/236976146-7fe9467e-f1af-41be-a619-c25558fcf7c6.png">
 </p>
 
-## Conclusion
+# Conclusion
 
 Below is a picture of our final circuit design for both the camera and the spectrum analyzer.
 
@@ -167,7 +169,7 @@ Below is a picture of our final circuit design for both the camera and the spect
   <img width="600" height="600" src="https://user-images.githubusercontent.com/89352294/236730609-75a2ceb3-1c65-43fa-9678-b7ec356aaea4.jpg">
 </p>
 
-## References
+# References
 
 * https://petapixel.com/2019/05/20/i-built-a-kilopixel-camera-that-uses-a-single-photoresistor-for-portraits/
 
