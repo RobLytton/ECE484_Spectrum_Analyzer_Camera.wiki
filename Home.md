@@ -10,6 +10,7 @@ For our group project, we decided to create a Spectrum Analyzer Camera. After br
 ![IMG_6163](https://user-images.githubusercontent.com/95442814/236979401-3bd22929-eb4c-4f98-bf4f-7fef45e98031.jpg)
 
 **Photoresistor Camera Demo:** https://youtube.com/shorts/GQnKj7OS_XA?feature=share
+
 **Photoresistor Camera & Spectrum Analyzer Demo:** https://youtu.be/xWWPARg5Cgk
 ## Proposal
 Members - Rob Lytton, Alyssa Winn, John Dahlquist, and Teddy Lea
