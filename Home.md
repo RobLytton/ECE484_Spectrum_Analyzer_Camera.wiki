@@ -102,11 +102,11 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/95442814/236980901-43f6b72e-e6cf-4947-b424-bffadadffbe2.jpg">
-</p
+</p>
 
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/95442814/236980919-cb0d5de3-b998-46cd-a835-0d0bb33cd9ac.jpg">
-</p
+</p>
 
 
 
