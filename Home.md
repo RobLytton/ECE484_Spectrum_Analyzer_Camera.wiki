@@ -72,10 +72,13 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 **Initial:**
 <p align="center">
-   <img src= https://user-images.githubusercontent.com/95442814/226186899-f18150a0-e218-450a-abfc-f4ce78205d88.png>
+   <img width="700" src= https://user-images.githubusercontent.com/95442814/226186899-f18150a0-e218-450a-abfc-f4ce78205d88.png>
 </p>
 
-![image](https://user-images.githubusercontent.com/95442814/236979948-e6fc7de8-aa93-4b89-953b-014bcdd6b1ac.png)
+**Final (Pre Demo/Submission):**
+<p align="center">
+   <img src= https://user-images.githubusercontent.com/95442814/236986928-020cbe04-7b9a-4c3f-b9ce-0441f0d27286.png>
+</p>
 
 
 
