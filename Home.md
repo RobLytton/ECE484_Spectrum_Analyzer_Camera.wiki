@@ -129,7 +129,18 @@ https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo
 
 # Arduino/Python Coding
 
+Our Python code takes in an audio file and samples it in semi real time
+it does this by sampling every 8th of a second
+it then takes the fft of those samples and averages them into 64 samples
+it then sends the max value of that fft sample
+the next data sent over the ethernet is the 64 samples of the fft
 
+Our Arduino code puts each sample into the matrix and sends 2 different ready signals back to the master
+-1 means it is ready for next fft 
+-2 means it is ready for the next samp
+
+There is another section of our code that cycles through a 2 shift registers and gets the values from a 
+2*8 matrix of photoresistors and maps it to the bottom of our led matrix
 
 
 # Issues Encountered
@@ -144,7 +155,7 @@ While working through the project, we ran into a few problems. Below is a bullet
                   - Fix: Creating two separate variables for each row of the breadboard.
           * Arduino 5V pin had a wire piece lodged into it, so we were unable to use that port.
                   - Fix: Implemented the use of an Arduino Mega, also giving us extra ports to use.
-          * Team members not showing up to agreed upon times.
+         
 
 # Time Breakdown
 
