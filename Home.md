@@ -65,7 +65,7 @@ This kind of idea where the synthesizer is on top on a picture:
 </p>
 
 # Design Process
-At the beginning of our project, a Gantt chart was created by Teddy Lea to keep track of our progress throughout the semester. 
+At the beginning of our project, a Gantt chart was created by Teddy Lea to keep track of our progress throughout the semester. From these base steps we used the circular development method to create simple functional components, but then would add more complex features and combine them to make a more advanced working final product.
 
 **Gantt Chart Link:**
 https://docs.google.com/spreadsheets/d/1ziDX36n272tjUZuWf0g_6wUvSxBMxqEIyeiouTYo8yE/edit?usp=sharing
@@ -144,7 +144,7 @@ Our Arduino code puts each sample into the matrix and sends 2 different ready si
 The code overlays a color spectrum over it
 
 There is another section of our code that cycles through 2 analog shift registers and gets the values from a 
-2*8 matrix of photoresistors and maps each photo resistor to a 4*4 square at the bottom of our led matrix
+2x8 matrix of photoresistors and maps each photo resistor to a 4x4 square at the bottom of our led matrix
 
 # Issues Encountered
 
