@@ -20,7 +20,7 @@ For our group project, we decided to create a Spectrum Analyzer Camera. After br
 
 **Photoresistor Camera & Spectrum Analyzer Demo:** https://youtu.be/xWWPARg5Cgk
 # Proposal
-Members - Rob Lytton, Alyssa Winn, John Dahlquist, and Teddy Lea
+Members - Rob Lytton, Alyssa Winn, Teddy Lea, and John Dahlquist
 
 Our plan is to make a spectrum analyzer. 
 This will preform the fourier transform and display the results to an array of LEDs.  We are planning for these LEDs to be multicolored from one end of the spectrum to the other to represent the different frequencies.
