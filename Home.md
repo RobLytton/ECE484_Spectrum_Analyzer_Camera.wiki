@@ -3,8 +3,6 @@ Welcome to the ECE484_Spectrum_Analyzer_Camera wiki!
 # Introduction to Project
 For our group project, we decided to create a Spectrum Analyzer Camera. After brainstorming the idea of an entertainment system, credit to group member Rob Lytton, we thought creating a LED matrix that responds to displaying (through a split screen) both the input of sampled .wav data and the detection of a photoresistor camera would be an interesting challenge. Please navigate further below to learn more information on the Spectrum Analyzer Camera.
 
-**Here Are Links to Our Demo Videos**
-
 
 **Spectrum Analyzer**
 <p align="center">
@@ -16,9 +14,13 @@ For our group project, we decided to create a Spectrum Analyzer Camera. After br
   <img width="600"  src= https://user-images.githubusercontent.com/95442814/236979401-3bd22929-eb4c-4f98-bf4f-7fef45e98031.jpg>
 </p>
 
+**Here Are Links to Our Demo Videos**
+
 **Photoresistor Camera Demo:** https://youtube.com/shorts/GQnKj7OS_XA?feature=share
 
 **Photoresistor Camera & Spectrum Analyzer Demo:** https://youtu.be/xWWPARg5Cgk
+
+**Sine Wave Demo:** https://youtube.com/shorts/ihAXpfjs3tY
 # Proposal
 Members - Rob Lytton, Alyssa Winn, Teddy Lea, and John Dahlquist
 
